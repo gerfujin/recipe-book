@@ -5,4 +5,4 @@ Each recipe is a separate file in the `recipes/` folder.
 
 ## Recipes
 
-- No recipes yet
+- [Shawarma](recipes/shawarma.md)
