@@ -1,0 +1,15 @@
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Homework report and screenshots (not part of the project)
+*.docx
+*.pdf
+screenshots/
