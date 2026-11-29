@@ -7,3 +7,5 @@ Each recipe is a separate file in the `recipes/` folder.
 
 - [Shawarma](recipes/shawarma.md)
 - [Syrniki](recipes/syrniki.md)
+- Olivier salad (coming soon)
+
