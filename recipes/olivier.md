@@ -21,6 +21,6 @@ Time: 1 hour + cooling
 
 1. Boil the potatoes, carrots and eggs, then let them cool.
 2. Peel everything and cut into small cubes.
-3. Cut the sausage and cucumbers into cubes too.
+3. Cut the sausage (or boiled chicken) and cucumbers into cubes too.
 4. Mix everything with the peas and mayonnaise, add salt.
 
